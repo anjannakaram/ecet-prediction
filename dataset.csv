@@ -1,0 +1,89 @@
+College,District,Branch,Category,Last_Rank,Gender,Special
+JNTU Hyderabad,Hyderabad,CSE,OC,120,Any,None
+JNTU Hyderabad,Hyderabad,CSE,BC-A,850,Any,None
+JNTU Hyderabad,Hyderabad,CSE,BC-B,900,Any,None
+JNTU Hyderabad,Hyderabad,CSE,SC,1800,Any,PH
+JNTU Hyderabad,Hyderabad,CSE,ST,2500,Female,NCC
+
+JNTU Hyderabad,Hyderabad,ECE,OC,200,Any,None
+JNTU Hyderabad,Hyderabad,ECE,BC-A,1000,Any,None
+JNTU Hyderabad,Hyderabad,ECE,BC-B,1100,Any,None
+JNTU Hyderabad,Hyderabad,ECE,SC,2100,Any,SPORTS
+JNTU Hyderabad,Hyderabad,ECE,ST,2800,Female,CAP
+
+JNTU Hyderabad,Hyderabad,IT,OC,150,Any,None
+JNTU Hyderabad,Hyderabad,IT,BC-A,900,Any,None
+JNTU Hyderabad,Hyderabad,IT,SC,1900,Any,PH
+JNTU Hyderabad,Hyderabad,IT,ST,2600,Female,NCC
+
+JNTU Hyderabad,Hyderabad,Mechanical,OC,800,Any,None
+JNTU Hyderabad,Hyderabad,Mechanical,BC-A,1800,Any,None
+JNTU Hyderabad,Hyderabad,Mechanical,SC,2800,Any,SPORTS
+JNTU Hyderabad,Hyderabad,Mechanical,ST,3500,Female,CAP
+
+JNTU Hyderabad,Hyderabad,Civil,OC,1000,Any,None
+JNTU Hyderabad,Hyderabad,Civil,BC-A,2000,Any,None
+JNTU Hyderabad,Hyderabad,Civil,SC,3000,Any,PH
+JNTU Hyderabad,Hyderabad,Civil,ST,3800,Female,NCC
+
+Osmania University,Hyderabad,CSE,OC,140,Any,None
+Osmania University,Hyderabad,CSE,BC-A,900,Any,None
+Osmania University,Hyderabad,CSE,BC-B,950,Any,None
+Osmania University,Hyderabad,CSE,SC,1900,Female,SPORTS
+Osmania University,Hyderabad,CSE,ST,2600,Any,None
+
+Osmania University,Hyderabad,ECE,OC,250,Any,None
+Osmania University,Hyderabad,ECE,BC-A,1100,Any,None
+Osmania University,Hyderabad,ECE,SC,2200,Any,PH
+Osmania University,Hyderabad,ECE,ST,2900,Female,NCC
+
+Osmania University,Hyderabad,Mechanical,OC,900,Any,None
+Osmania University,Hyderabad,Mechanical,BC-A,1900,Any,None
+Osmania University,Hyderabad,Mechanical,SC,2900,Any,SPORTS
+Osmania University,Hyderabad,Mechanical,ST,3600,Female,CAP
+
+CBIT,Hyderabad,CSE,OC,200,Any,None
+CBIT,Hyderabad,CSE,BC-A,1000,Any,None
+CBIT,Hyderabad,CSE,BC-B,1100,Any,None
+CBIT,Hyderabad,CSE,SC,2000,Any,CAP
+CBIT,Hyderabad,CSE,ST,3000,Female,NCC
+
+CBIT,Hyderabad,ECE,OC,300,Any,None
+CBIT,Hyderabad,ECE,BC-A,1200,Any,None
+CBIT,Hyderabad,ECE,SC,2300,Any,PH
+CBIT,Hyderabad,ECE,ST,3100,Female,NCC
+
+CBIT,Hyderabad,Civil,OC,1200,Any,None
+CBIT,Hyderabad,Civil,BC-A,2200,Any,None
+CBIT,Hyderabad,Civil,SC,3200,Any,SPORTS
+CBIT,Hyderabad,Civil,ST,4000,Female,CAP
+
+VNR VJIET,Hyderabad,CSE,OC,130,Any,None
+VNR VJIET,Hyderabad,CSE,BC-A,850,Any,None
+VNR VJIET,Hyderabad,CSE,SC,1700,Any,PH
+VNR VJIET,Hyderabad,CSE,ST,2400,Female,NCC
+
+VNR VJIET,Hyderabad,ECE,OC,400,Any,None
+VNR VJIET,Hyderabad,ECE,BC-A,1400,Any,None
+VNR VJIET,Hyderabad,ECE,SC,2500,Any,SPORTS
+VNR VJIET,Hyderabad,ECE,ST,3200,Female,CAP
+
+MGIT,Hyderabad,CSE,OC,300,Any,None
+MGIT,Hyderabad,CSE,BC-A,1100,Any,None
+MGIT,Hyderabad,CSE,SC,2200,Any,SPORTS
+MGIT,Hyderabad,CSE,ST,3200,Female,CAP
+
+GRIET,Hyderabad,CSE,OC,250,Any,None
+GRIET,Hyderabad,CSE,BC-A,1050,Any,None
+GRIET,Hyderabad,CSE,SC,2100,Any,PH
+GRIET,Hyderabad,CSE,ST,3000,Female,NCC
+
+CVR,Hyderabad,CSE,OC,500,Any,None
+CVR,Hyderabad,CSE,BC-A,1500,Any,None
+CVR,Hyderabad,CSE,SC,2700,Any,SPORTS
+CVR,Hyderabad,CSE,ST,3500,Female,CAP
+
+CMR,Hyderabad,CSE,OC,600,Any,None
+CMR,Hyderabad,CSE,BC-A,1700,Any,None
+CMR,Hyderabad,CSE,SC,3000,Any,PH
+CMR,Hyderabad,CSE,ST,3800,Female,NCC
