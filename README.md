@@ -13,5 +13,3 @@ Python, Pandas, Scikit-learn, Streamlit
 ## 🌐 Live Demo
 https://ecet-prediction.streamlit.app/
 
-## 📷 Screenshots
-(Add your images)
